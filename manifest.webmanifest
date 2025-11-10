@@ -1,0 +1,21 @@
+{
+  "name": "Lavender Workout Tracker",
+  "short_name": "Lavender",
+  "description": "Minimal pink & purple workout tracker with calendar, video logs, analytics, and share card export.",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#fff8fb",
+  "theme_color": "#cbb5ff",
+  "icons": [
+    {
+      "src": "icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}

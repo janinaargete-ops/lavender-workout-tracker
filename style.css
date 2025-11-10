@@ -1,0 +1,41 @@
+
+:root {
+  --pink: #f8cfe1;
+  --pink-50: #fff0f7;
+  --purple: #cbb5ff;
+  --ink: #2a2342;
+}
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  font-family: ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, "Helvetica Neue", Arial, "Noto Sans", "Apple Color Emoji";
+  background: linear-gradient(180deg, var(--pink-50), #f3ecff);
+  color: var(--ink);
+}
+.container { max-width: 1100px; margin: 0 auto; padding: 16px; }
+header { display:flex; align-items:center; justify-content:space-between; gap:8px; padding: 8px 0;}
+.brand { font-weight: 800; font-size: 22px; color:#4b3d71;}
+nav button {
+  border:1px solid #dccbff; border-radius: 999px; background:#ffffffb3; padding:6px 10px; margin:2px; color:#4b3d71;
+}
+nav button.active { background:white; box-shadow: 0 1px 4px rgba(0,0,0,.06); }
+.card {
+  background: #ffffffeb; border:1px solid #f3c6da; border-radius: 16px; padding: 16px; margin: 12px 0;
+  box-shadow: 0 1px 4px rgba(0,0,0,.04);
+}
+.input, select, textarea {
+  border:1px solid #d7c8ff; border-radius: 12px; padding:10px; width:100%; background:white; color:var(--ink);
+}
+.row { display:grid; grid-template-columns: repeat(12, 1fr); gap: 10px; }
+.col-6 { grid-column: span 6; } .col-12{ grid-column: span 12; }
+.badge { display:inline-block; border:1px solid #d7c8ff; background:#f5f0ff; color:#5d4d86; border-radius:999px; padding:2px 8px; font-size:12px; }
+.btn { border:1px solid #d7c8ff; border-radius:12px; padding:8px 12px; background:#fff; color:#4b3d71; }
+.btn-prim { background:#fff; }
+.grid-7 { display:grid; grid-template-columns: repeat(7,1fr); gap:8px; }
+.day { height:110px; border:1px solid #d7c8ff; border-radius:14px; background:#ffffffcc; padding:8px; text-align:left; }
+.small { font-size:12px; color:#5d4d86; }
+hr.pink { border:0; height:1px; background:var(--pink); }
+.video { width:100%; border:1px solid #d7c8ff; border-radius:12px; }
+#share-canvas { width:100%; max-width:640px; border-radius:20px; border:2px solid var(--purple); background: linear-gradient(180deg, #fff0f7, #f3ecff); }
+.footer { text-align:center; font-size:12px; color:#6b5a94; padding: 8px 0 24px; }
+@media (max-width: 700px) { .col-6 { grid-column: span 12; } }
